@@ -8,3 +8,4 @@ Release Drafts:
 - [v0.0.8](https://github.com/pysat/pysatSpaceWeather/wiki/v0.0.8)
 - [v0.0.9](https://github.com/pysat/pysatSpaceWeather/wiki/v0.0.9)
 - [v0.0.10](https://github.com/pysat/pysatSpaceWeather/wiki/v0.0.10)
+- [v0.2.2](https://github.com/pysat/pysatSpaceWeather/wiki/v0.2.2)
